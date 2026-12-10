@@ -8,110 +8,455 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Literata:wght@400;500;600&family=Inter:wght@400;500;600&display=swap&subset=cyrillic" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
+<script>document.documentElement.classList.add('js-ready');</script>
 </head>
-<body>
+<body id="top">
 
-<nav class="sidebar" aria-label="Main">
-  <a href="index.html" aria-current="page">Who am I</a>
-  <a href="scope.html">Scope of practice</a>
-  <a href="experience.html">Experience</a>
-  <a href="fees-availability.html">Fees &amp; availability</a>
-  <a href="contact.html">Contact</a>
-</nav>
+<header class="site-header" id="siteHeader">
+  <div class="container navbar">
+    <a class="nav-logo" href="#top" aria-label="Mykyta Melnik — back to top">
+      <span class="nav-logo-mark" aria-hidden="true">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M5 17C5 11.2 9.2 6.5 16.5 6C16.2 12.8 11.8 17.5 5 17Z" fill="#2B615A" fill-opacity="0.18" stroke="#2B615A" stroke-width="1.7" stroke-linejoin="round"/>
+          <path d="M5 17C8.8 14.2 12.2 11.2 15.8 6.8" stroke="#2B615A" stroke-width="1.5" stroke-linecap="round"/>
+          <path d="M9.5 18.5C13.2 18.5 17.8 16.2 19 11.2" stroke="#A85D3B" stroke-width="1.7" stroke-linecap="round"/>
+        </svg>
+      </span>
+      <span class="nav-logo-text">
+        <span class="nav-logo-name">Mykyta Melnik</span>
+        <span class="nav-logo-role">Psychological Consultant</span>
+      </span>
+    </a>
+
+    <button class="nav-toggle" id="navToggle" type="button" aria-expanded="false" aria-controls="navMenu" aria-label="Toggle navigation menu">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+        <line x1="4" y1="7" x2="20" y2="7"></line>
+        <line x1="4" y1="12" x2="20" y2="12"></line>
+        <line x1="4" y1="17" x2="20" y2="17"></line>
+      </svg>
+    </button>
+
+    <div class="nav-menu" id="navMenu">
+      <nav class="nav-links" aria-label="Primary">
+        <a href="#about" data-nav-link="about">Who am I</a>
+        <a href="#scope" data-nav-link="scope">Scope</a>
+        <a href="#experience" data-nav-link="experience">Experience</a>
+        <a href="#fees" data-nav-link="fees">Fees</a>
+        <a href="#contact" data-nav-link="contact">Contact</a>
+      </nav>
+      <a class="nav-cta" href="booking.html?option=first">Book a conversation</a>
+    </div>
+  </div>
+
+  <div class="scroll-progress-track" aria-hidden="true">
+    <div class="scroll-progress-fill" id="scrollProgress"></div>
+  </div>
+</header>
 
 <main>
 
-  <section class="hero-section">
-    <div class="hero-text">
-      <h1>You say you're fine. Your sleep schedule disagrees.</h1>
-      <p class="lede">Psychological consultation in Ukrainian, Russian, or English — for anxiety, sleep, low mood, relationships, big transitions, or just needing to think out loud with someone trained to listen.</p>
-      <div class="hero-cta-row">
-        <a class="btn-primary" href="contact.html">Book a first conversation</a>
-        <a class="link-quiet" href="scope.html">See what I help with</a>
+  <!-- Who am I / Hero -->
+  <section id="about" class="band band--hero">
+    <div class="container">
+      <div class="hero-grid">
+        <div class="hero-text" data-reveal>
+          <span class="hero-eyebrow"><span class="status-dot" aria-hidden="true"></span>Accepting new clients &middot; Online video call</span>
+          <h1>You say you're fine. Your sleep schedule disagrees.</h1>
+          <p class="lede">Psychological consultation in Ukrainian, Russian, or English — for anxiety, sleep, low mood, relationships, big transitions, or just needing to think out loud with someone trained to listen.</p>
+          <div class="hero-cta-row">
+            <a class="btn-primary" href="booking.html?option=first">Book a first conversation</a>
+            <a class="link-quiet" href="#scope">See what I help with</a>
+          </div>
+        </div>
+
+        <div class="hero-visual" data-reveal data-reveal-delay="1">
+          <img class="portrait" src="IMG_1262.jpeg" width="440" height="440" alt="Portrait of Mykyta Melnik" fetchpriority="high">
+          <p class="visual-caption"><strong>Mykyta Melnik</strong>Psychological Consultant</p>
+          <div class="lang-badges" aria-label="Consultation languages">
+            <span class="lang-badge">English</span>
+            <span class="lang-badge">Українська</span>
+            <span class="lang-badge">Русский</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="bridge" data-reveal>
+        <p>Some weeks the noise in your head is louder than everything else going on around you — work, relationships, a move you're still adjusting to, or just the ordinary weight of being a person. You don't need a crisis to justify wanting to talk about it.</p>
+        <p>I offer a space to think out loud in Ukrainian, Russian, or English — structured enough to actually get somewhere, relaxed enough that it doesn't feel like homework.</p>
+      </div>
+
+      <h2 class="sub-heading" data-reveal>What I help with</h2>
+      <div class="specialty-grid">
+        <div class="specialty-item" data-reveal data-reveal-delay="1">
+          <h3>Anxiety &amp; worry</h3>
+          <p>The 2am spiral, the racing thoughts, the tension that never fully switches off.</p>
+        </div>
+        <div class="specialty-item" data-reveal data-reveal-delay="2">
+          <h3>Sleep difficulties</h3>
+          <p>Can't fall asleep, can't stay asleep, or wake up more tired than you went to bed.</p>
+        </div>
+        <div class="specialty-item" data-reveal data-reveal-delay="3">
+          <h3>Low mood</h3>
+          <p>The flatness, the low energy, the "nothing feels like much lately." Non-clinical support.</p>
+        </div>
+        <div class="specialty-item" data-reveal data-reveal-delay="4">
+          <h3>Relationship difficulties</h3>
+          <p>Conflict, distance, or just not knowing how to say the thing you need to say.</p>
+        </div>
+        <div class="specialty-item" data-reveal data-reveal-delay="5">
+          <h3>Stress &amp; life transitions</h3>
+          <p>A new job, a new chapter, a version of your life you didn't fully choose.</p>
+        </div>
+        <div class="specialty-item" data-reveal data-reveal-delay="6">
+          <h3>Adjusting to a new place</h3>
+          <p>Different language, different rhythm, family a video call away instead of a five-minute walk.</p>
+        </div>
+      </div>
+
+      <div class="about-split">
+        <div class="prose" data-reveal>
+          <h2>Who I am</h2>
+          <p>I come from an international background and hold an international diploma in psychology, after ten years living and working across three countries in Europe. That mix of training and lived experience shows up in how I work — from staffing crisis lines to supporting refugees through unfamiliar medical systems and helping veterans find their footing back in civilian life. What I've learned across all of it: most people don't need to be fixed. They need someone steady to think out loud with.</p>
+          <p>I offer consultation, not clinical treatment — no jargon, no diagnosis, just a grounded conversation about what's actually going on.</p>
+        </div>
+
+        <div class="facts-grid" data-reveal data-reveal-delay="1">
+          <div class="fact-card">
+            <div class="fact-label">Background</div>
+            <div class="fact-value"><a href="#experience">B.Sc. Psychology, international program</a></div>
+          </div>
+          <div class="fact-card">
+            <div class="fact-label">Languages</div>
+            <div class="fact-value">English &middot; Українська &middot; Русский</div>
+          </div>
+          <div class="fact-card">
+            <div class="fact-label">Format</div>
+            <div class="fact-value">Online, via video call</div>
+          </div>
+          <div class="fact-card">
+            <div class="fact-label">Fees</div>
+            <div class="fact-value"><a href="#fees">&euro; 30 &middot; Reduced-rate spots available</a></div>
+          </div>
+        </div>
       </div>
     </div>
-    <div class="hero-visual">
-      <img class="portrait" src="IMG_1262.jpeg" width="440" height="440" alt="Portrait of Mykyta Melnik" fetchpriority="high">
-      <p class="visual-caption"><strong>Mykyta Melnik</strong>Psychological Consultant</p>
+  </section>
+
+  <!-- Scope of practice -->
+  <section id="scope" class="band band--tinted">
+    <div class="container">
+      <header class="section-header" data-reveal>
+        <span class="section-eyebrow">Scope of practice</span>
+        <h2>Where I can help — and where a clinician should</h2>
+        <p class="section-lead">Not every kind of struggle needs the same kind of help. Here's where consultation is useful, and where you deserve someone with different training.</p>
+      </header>
+
+      <div class="two-col-grid">
+        <div class="card-panel" data-reveal data-reveal-delay="1">
+          <h3>What I work with</h3>
+          <p class="card-panel-intro">Non-clinical psychological consultation focused on clarity, everyday coping, and grounded reflection.</p>
+          <ul class="plain">
+            <li>Anxiety and persistent worry</li>
+            <li>Sleep difficulties</li>
+            <li>Low mood (non-clinical support)</li>
+            <li>Relationship and interpersonal difficulties</li>
+            <li>Stress and life transitions</li>
+          </ul>
+        </div>
+
+        <div class="card-panel card-panel--muted" data-reveal data-reveal-delay="2">
+          <h3>What I don't work with</h3>
+          <p class="card-panel-intro">These need medical or clinical care I'm not licensed to provide — please reach out to a licensed clinician, psychiatrist, or the resources below instead:</p>
+          <ul class="plain">
+            <li>Psychotic disorders (e.g. schizophrenia)</li>
+            <li>Eating disorders (e.g. anorexia, bulimia)</li>
+            <li>Active suicidal crisis or self-harm requiring emergency care</li>
+            <li>Substance dependency requiring medical detox</li>
+            <li>Court-mandated therapy</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="crisis-box" role="note" aria-label="Immediate crisis resources" data-reveal>
+        <h3>If you're in immediate danger or crisis</h3>
+        <p>Please contact one of these services instead of waiting for a scheduled session:</p>
+        <p><strong>Germany</strong> — emergency: <a class="crisis-tel" href="tel:112">112</a>. TelefonSeelsorge (free, 24/7): <a class="crisis-tel" href="tel:08001110111">0800 111 0 111</a>.</p>
+        <p><strong>Ukraine</strong> — medical emergency: <a class="crisis-tel" href="tel:103">103</a>. Ministry of Health mental health support line (24/7): <a class="crisis-tel" href="tel:0800505501">0 800 505 501</a>. National Psychological Association hotline (10:00–20:00 daily): <a class="crisis-tel" href="tel:0800100102">0 800 100 102</a>.</p>
+        <p>Wherever you are, local emergency services or a crisis line can respond faster than a scheduled session.</p>
+      </div>
+
+      <p class="prose" data-reveal>Not sure where you fit? <a href="#contact">Just ask</a> — I'd rather point you in the right direction than leave you guessing.</p>
     </div>
   </section>
 
-  <hr class="rule">
+  <!-- Experience -->
+  <section id="experience" class="band">
+    <div class="container">
+      <header class="section-header" data-reveal>
+        <span class="section-eyebrow">Experience &amp; background</span>
+        <h2>Training, crisis work, and lived context</h2>
+        <p class="section-lead">I've lived and worked across three countries in Europe, picking up languages along the way — which mostly means I've learned to listen well, regardless of where someone's coming from.</p>
+      </header>
 
-  <section class="bridge prose">
-    <p>Some weeks the noise in your head is louder than everything else going on around you — work, relationships, a move you're still adjusting to, or just the ordinary weight of being a person. You don't need a crisis to justify wanting to talk about it.</p>
-    <p>I offer a space to think out loud in Ukrainian, Russian, or English — structured enough to actually get somewhere, relaxed enough that it doesn't feel like homework.</p>
+      <div class="exp-columns">
+        <div>
+          <h3 class="exp-group-title" data-reveal>Counselling &amp; crisis experience</h3>
+          <div class="timeline">
+            <div class="entry" data-reveal data-reveal-delay="1">
+              <div class="role">Psycho-Social Counselling Intern</div>
+              <div class="org-dates">Krisenchat GmbH</div>
+              <p>Supported over 200 people through high-risk situations — including suicidality, violence, and child endangerment — while completing rigorous training in crisis response, risk assessment, and confidentiality.</p>
+            </div>
+
+            <div class="entry" data-reveal data-reveal-delay="2">
+              <div class="role">Volunteer Psychological Crisis Counsellor</div>
+              <div class="org-dates">Civic Association "Centuria"</div>
+              <p>Helped veterans rebuild their footing after service, coordinating with clinics and health organisations to get people the right kind of support — not just a sympathetic ear.</p>
+            </div>
+
+            <div class="entry" data-reveal data-reveal-delay="3">
+              <div class="role">Translator, Medical Centre</div>
+              <div class="org-dates">Johanniter GmbH</div>
+              <p>Bridged the gap between local doctors and Ukrainian refugees, turning confusing medical systems into something navigable — one consultation at a time.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="exp-aside-stack">
+          <h3 class="exp-group-title" data-reveal>Education &amp; background</h3>
+          <div class="entry" data-reveal data-reveal-delay="1">
+            <div class="role">B.Sc. in Psychology</div>
+            <div class="org-dates">Jacobs University Bremen</div>
+            <p>Thesis on trust and institutional psychology — research grounding for how people decide who to open up to.</p>
+          </div>
+
+          <div class="entry" data-reveal data-reveal-delay="2">
+            <div class="role">International Baccalaureate Diploma</div>
+            <div class="org-dates">Carlsbad International School</div>
+          </div>
+
+          <div class="entry" data-reveal data-reveal-delay="3">
+            <div class="role">Other professional background</div>
+            <p>Outside the counselling room, roles in HR and administration sharpened the same skills that matter most in a session: staying calm under pressure, reading people accurately, and turning a hard conversation into a productive one.</p>
+          </div>
+
+          <div class="entry" data-reveal data-reveal-delay="4">
+            <div class="role">Languages</div>
+            <p>Sessions run natively in English, Ukrainian, or Russian — no translation, no lost nuance.</p>
+            <div class="lang-badges" style="justify-content: flex-start; margin-top: 12px;">
+              <span class="lang-badge">English</span>
+              <span class="lang-badge">Українська</span>
+              <span class="lang-badge">Русский</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
   </section>
 
-  <h2>What I help with</h2>
-  <div class="specialty-grid">
-    <div class="specialty-item">
-      <h3>Anxiety &amp; worry</h3>
-      <p>The 2am spiral, the racing thoughts, the tension that never fully switches off.</p>
-    </div>
-    <div class="specialty-item">
-      <h3>Sleep difficulties</h3>
-      <p>Can't fall asleep, can't stay asleep, or wake up more tired than you went to bed.</p>
-    </div>
-    <div class="specialty-item">
-      <h3>Low mood</h3>
-      <p>The flatness, the low energy, the "nothing feels like much lately." Non-clinical support.</p>
-    </div>
-    <div class="specialty-item">
-      <h3>Relationship difficulties</h3>
-      <p>Conflict, distance, or just not knowing how to say the thing you need to say.</p>
-    </div>
-    <div class="specialty-item">
-      <h3>Stress &amp; life transitions</h3>
-      <p>A new job, a new chapter, a version of your life you didn't fully choose.</p>
-    </div>
-    <div class="specialty-item">
-      <h3>Adjusting to a new place</h3>
-      <p>Different language, different rhythm, family a video call away instead of a five-minute walk.</p>
-    </div>
-  </div>
+  <!-- Fees & availability -->
+  <section id="fees" class="band band--tinted">
+    <div class="container">
+      <header class="section-header" data-reveal>
+        <span class="section-eyebrow">Fees &amp; availability</span>
+        <h2>Straightforward rates, straightforward booking</h2>
+        <p class="section-lead">No hidden packages or long-term lock-ins — start with one conversation and decide from there.</p>
+      </header>
 
-  <section class="prose">
-    <h2>Who I am</h2>
-    <p>I come from an international background and hold an international diploma in psychology, after ten years living and working across three countries in Europe. That mix of training and lived experience shows up in how I work — from staffing crisis lines to supporting refugees through unfamiliar medical systems and helping veterans find their footing back in civilian life. What I've learned across all of it: most people don't need to be fixed. They need someone steady to think out loud with.</p>
-    <p>I offer consultation, not clinical treatment — no jargon, no diagnosis, just a grounded conversation about what's actually going on.</p>
-    <p><a class="link-quiet" href="experience.html">More about my training and background &rarr;</a></p>
+      <div class="availability-card" data-reveal>
+        <div>
+          <div class="avail-label">Status</div>
+          <div class="avail-value">Currently accepting new clients</div>
+        </div>
+        <div>
+          <div class="avail-label">Typical hours</div>
+          <div class="avail-value">Tuesdays &amp; Thursdays, 16:00–20:00 CET</div>
+        </div>
+        <div>
+          <div class="avail-label">Format</div>
+          <div class="avail-value">Online video call (45–50 min)</div>
+        </div>
+      </div>
+
+      <div class="fee-grid">
+        <div class="fee-card fee-card--featured" data-reveal data-reveal-delay="1">
+          <div class="role">First consultation</div>
+          <div class="fee-price">&euro; 30</div>
+          <p class="fee-note">45–50 minutes — or free if you carry on with a second consultation.</p>
+          <a class="fee-action" href="booking.html?option=first">Book first consultation &rarr;</a>
+        </div>
+        <div class="fee-card" data-reveal data-reveal-delay="2">
+          <div class="role">Single session</div>
+          <div class="fee-price">&euro; 30</div>
+          <p class="fee-note">50 minutes via online video call, in English, Ukrainian, or Russian.</p>
+          <a class="fee-action" href="booking.html?option=single">Book single session &rarr;</a>
+        </div>
+      </div>
+
+      <div class="reduced-rate-row" data-reveal>
+        <p class="prose">A limited number of reduced-rate spots are available for students, veterans and people with disabilities; ask when you reach out.</p>
+        <a class="link-quiet" href="booking.html?option=reduced">Request a reduced-rate spot &rarr;</a>
+      </div>
+    </div>
   </section>
 
-  <div class="facts-strip">
-    <div class="fact">
-      <div class="fact-label">Background</div>
-      <div class="fact-value"><a href="experience.html">B.Sc. Psychology, international program</a></div>
-    </div>
-    <div class="fact">
-      <div class="fact-label">Languages</div>
-      <div class="fact-value">English &middot; Українська &middot; Русский</div>
-    </div>
-    <div class="fact">
-      <div class="fact-label">Format</div>
-      <div class="fact-value">Online, via video call</div>
-    </div>
-    <div class="fact">
-      <div class="fact-label">Fees</div>
-      <div class="fact-value"><a href="fees-availability.html">See current rates &amp; openings</a></div>
-    </div>
-  </div>
+  <!-- Contact / Booking Formular -->
+  <section id="contact" class="band">
+    <div class="container">
+      <header class="section-header" data-reveal>
+        <span class="section-eyebrow">Booking &amp; contact</span>
+        <h2>Book a conversation</h2>
+        <p class="section-lead">Choose your preferred session and time below — your booking request is sent directly to <a href="mailto:Mykyta.melnik.work@gmail.com">Mykyta.melnik.work@gmail.com</a>.</p>
+      </header>
 
-  <div class="cta-banner">
-    <div>
-      <h2>Ready when you are.</h2>
-      <p>The first conversation isn't a commitment — it's just a conversation. No pressure, no obligation.</p>
+      <div class="booking-banner" id="bookingBanner" role="status" hidden>
+        <strong>Booking request sent.</strong> Thank you — your details have been forwarded to Mykyta.melnik.work@gmail.com. You'll receive a reply within 1–2 business days.
+      </div>
+
+      <div class="contact-layout">
+        <div class="contact-card" id="bookingCard" data-reveal data-reveal-delay="1">
+          <form class="contact-form" id="bookingForm" action="https://formsubmit.co/mykyta.melnik.work@gmail.com" method="POST">
+            <input type="hidden" name="_subject" value="New Consultation Booking Request — Mykyta Melnik">
+            <input type="hidden" name="_template" value="table">
+            <input type="hidden" name="_url" id="formSourceUrl" value="https://vltrbl.github.io/index.html">
+            <input type="hidden" name="_next" id="formNextUrl" value="">
+            <input type="text" name="_honey" class="form-honeypot" tabindex="-1" autocomplete="off" aria-hidden="true">
+
+            <div class="form-row">
+              <label>
+                Full name
+                <input type="text" name="name" id="clientName" placeholder="Your name" autocomplete="name" required>
+              </label>
+              <label>
+                Email address
+                <input type="email" name="email" placeholder="you@example.com" autocomplete="email" required>
+              </label>
+            </div>
+
+            <div class="form-row">
+              <label>
+                Phone or Messenger (optional)
+                <input type="tel" name="phone" placeholder="+49 ... or Telegram / WhatsApp" autocomplete="tel">
+              </label>
+              <label>
+                Preferred language
+                <select name="language" required>
+                  <option value="English">English</option>
+                  <option value="Ukrainian">Українська (Ukrainian)</option>
+                  <option value="Russian">Русский (Russian)</option>
+                </select>
+              </label>
+            </div>
+
+            <label>
+              Booking option
+              <select name="booking_type" id="bookingTypeSelect" required>
+                <option value="First consultation (45–50 min — €30, or free with 2nd session)">First consultation (45–50 min — &euro; 30, or free with 2nd session)</option>
+                <option value="Single session (50 min — €30)">Single session (50 min — &euro; 30)</option>
+                <option value="Reduced-rate spot inquiry">Reduced-rate spot (students, veterans, people with disabilities)</option>
+                <option value="General question before booking">General question before booking</option>
+              </select>
+            </label>
+
+            <div class="form-row">
+              <label>
+                Preferred day
+                <select name="preferred_day" required>
+                  <option value="Tuesday (16:00–20:00 CET)">Tuesday (16:00–20:00 CET)</option>
+                  <option value="Thursday (16:00–20:00 CET)">Thursday (16:00–20:00 CET)</option>
+                  <option value="Either Tuesday or Thursday">Either Tuesday or Thursday</option>
+                </select>
+              </label>
+              <label>
+                Preferred time (CET)
+                <select name="preferred_time" required>
+                  <option value="16:00 – 17:00 CET">16:00 – 17:00 CET</option>
+                  <option value="17:00 – 18:00 CET">17:00 – 18:00 CET</option>
+                  <option value="18:00 – 19:00 CET">18:00 – 19:00 CET</option>
+                  <option value="19:00 – 20:00 CET">19:00 – 20:00 CET</option>
+                  <option value="Flexible within 16:00–20:00 CET">Flexible within 16:00–20:00 CET</option>
+                </select>
+              </label>
+            </div>
+
+            <div class="form-row">
+              <label>
+                Preferred start date (optional)
+                <input type="date" name="preferred_date" id="preferredDate">
+              </label>
+              <label>
+                Main topic (optional)
+                <select name="topic">
+                  <option value="Not specified">Choose a topic or describe below</option>
+                  <option value="Anxiety & worry">Anxiety &amp; worry</option>
+                  <option value="Sleep difficulties">Sleep difficulties</option>
+                  <option value="Low mood">Low mood</option>
+                  <option value="Relationship difficulties">Relationship difficulties</option>
+                  <option value="Stress & life transitions">Stress &amp; life transitions</option>
+                  <option value="Adjusting to a new place">Adjusting to a new place</option>
+                  <option value="Other">Other</option>
+                </select>
+              </label>
+            </div>
+
+            <label>
+              What brings you here / brief note
+              <textarea name="message" placeholder="A few sentences on what you'd like to talk about, or any scheduling notes." required></textarea>
+            </label>
+
+            <label class="form-check">
+              <input type="checkbox" name="consent" value="Confirmed" required>
+              <span>I understand this is non-clinical psychological consultation (not emergency or medical care), and I agree that the details above are sent to Mykyta Melnik to arrange my appointment.</span>
+            </label>
+
+            <div class="form-actions">
+              <button class="submit" type="submit">Send booking request</button>
+              <a class="link-quiet" id="mailtoFallback" href="mailto:Mykyta.melnik.work@gmail.com?subject=Consultation%20Booking%20Request">Or send via email app</a>
+            </div>
+          </form>
+        </div>
+
+        <aside class="contact-aside" data-reveal data-reveal-delay="2">
+          <h3>Practical details</h3>
+          <div class="contact-aside-item">
+            <div class="contact-aside-label">Response time</div>
+            <div>Within 1–2 business days</div>
+          </div>
+          <div class="contact-aside-item">
+            <div class="contact-aside-label">Booking email</div>
+            <div><a href="mailto:Mykyta.melnik.work@gmail.com">Mykyta.melnik.work@gmail.com</a></div>
+          </div>
+          <div class="contact-aside-item">
+            <div class="contact-aside-label">Availability</div>
+            <div>Tuesdays &amp; Thursdays, 16:00–20:00 CET</div>
+          </div>
+          <div class="contact-aside-item">
+            <div class="contact-aside-label">Format &amp; Languages</div>
+            <div>Online video call &middot; English, Українська, Русский</div>
+          </div>
+        </aside>
+      </div>
+
+      <div class="note-box" data-reveal>
+        <p>This form isn't monitored around the clock and isn't suitable for emergencies. If you're in crisis, please see the resources in the <a href="#scope">scope of practice</a> section above.</p>
+      </div>
     </div>
-    <a class="btn-primary" href="contact.html">Book a first conversation</a>
-  </div>
+  </section>
 
 </main>
 
 <footer class="site">
-  <div class="wrap">
-    <span>English &middot; Українська &middot; Русский</span>
+  <div class="container">
+    <div class="footer-meta">
+      <span><strong>Mykyta Melnik</strong> &mdash; Psychological Consultant</span>
+      <span>Frankfurt am Main, Germany</span>
+      <span>English &middot; Українська &middot; Русский</span>
+    </div>
+    <a class="footer-top" href="#top">Back to top &uarr;</a>
   </div>
 </footer>
+
+<script src="main.js"></script>
 
 </body>
 </html>

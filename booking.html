@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Book a Conversation — Mykyta Melnik</title>
+<meta name="description" content="Book an online psychological consultation with Mykyta Melnik in English, Ukrainian, or Russian.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Literata:wght@400;500;600&family=Inter:wght@400;500;600&display=swap&subset=cyrillic" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<script>document.documentElement.classList.add('js-ready');</script>
+</head>
+<body id="top">
+
+<header class="site-header" id="siteHeader">
+  <div class="container navbar">
+    <a class="nav-logo" href="index.html" aria-label="Mykyta Melnik — back to home">
+      <span class="nav-logo-mark" aria-hidden="true">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M5 17C5 11.2 9.2 6.5 16.5 6C16.2 12.8 11.8 17.5 5 17Z" fill="#2B615A" fill-opacity="0.18" stroke="#2B615A" stroke-width="1.7" stroke-linejoin="round"/>
+          <path d="M5 17C8.8 14.2 12.2 11.2 15.8 6.8" stroke="#2B615A" stroke-width="1.5" stroke-linecap="round"/>
+          <path d="M9.5 18.5C13.2 18.5 17.8 16.2 19 11.2" stroke="#A85D3B" stroke-width="1.7" stroke-linecap="round"/>
+        </svg>
+      </span>
+      <span class="nav-logo-text">
+        <span class="nav-logo-name">Mykyta Melnik</span>
+        <span class="nav-logo-role">Psychological Consultant</span>
+      </span>
+    </a>
+
+    <button class="nav-toggle" id="navToggle" type="button" aria-expanded="false" aria-controls="navMenu" aria-label="Toggle navigation menu">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+        <line x1="4" y1="7" x2="20" y2="7"></line>
+        <line x1="4" y1="12" x2="20" y2="12"></line>
+        <line x1="4" y1="17" x2="20" y2="17"></line>
+      </svg>
+    </button>
+
+    <div class="nav-menu" id="navMenu">
+      <nav class="nav-links" aria-label="Primary">
+        <a href="index.html#about">Who am I</a>
+        <a href="index.html#scope">Scope</a>
+        <a href="index.html#experience">Experience</a>
+        <a href="index.html#fees">Fees</a>
+        <a href="index.html#contact">Contact</a>
+      </nav>
+      <a class="nav-cta" href="booking.html?option=first" aria-current="page">Book a conversation</a>
+    </div>
+  </div>
+
+  <div class="scroll-progress-track" aria-hidden="true">
+    <div class="scroll-progress-fill" id="scrollProgress"></div>
+  </div>
+</header>
+
+<main>
+  <section class="band band--hero">
+    <div class="container">
+      <p style="margin-bottom: 20px;" data-reveal><a class="link-quiet" href="index.html">&larr; Back to main page</a></p>
+
+      <header class="section-header" data-reveal>
+        <span class="section-eyebrow">Appointment booking</span>
+        <h1>Book a conversation</h1>
+        <p class="section-lead">Choose your preferred session and time below — your booking request is sent directly to <a href="mailto:Mykyta.melnik.work@gmail.com">Mykyta.melnik.work@gmail.com</a>.</p>
+      </header>
+
+      <div class="booking-banner" id="bookingBanner" role="status" hidden>
+        <strong>Booking request sent.</strong> Thank you — your details have been forwarded to Mykyta.melnik.work@gmail.com. You'll receive a reply within 1–2 business days.
+      </div>
+
+      <div class="contact-layout">
+        <div class="contact-card" id="bookingCard" data-reveal data-reveal-delay="1">
+          <form class="contact-form" id="bookingForm" action="https://formsubmit.co/mykyta.melnik.work@gmail.com" method="POST">
+            <input type="hidden" name="_subject" value="New Consultation Booking Request — Mykyta Melnik">
+            <input type="hidden" name="_template" value="table">
+            <input type="hidden" name="_url" id="formSourceUrl" value="https://vltrbl.github.io/booking.html">
+            <input type="hidden" name="_next" id="formNextUrl" value="">
+            <input type="text" name="_honey" class="form-honeypot" tabindex="-1" autocomplete="off" aria-hidden="true">
+
+            <div class="form-row">
+              <label>
+                Full name
+                <input type="text" name="name" id="clientName" placeholder="Your name" autocomplete="name" required autofocus>
+              </label>
+              <label>
+                Email address
+                <input type="email" name="email" placeholder="you@example.com" autocomplete="email" required>
+              </label>
+            </div>
+
+            <div class="form-row">
+              <label>
+                Phone or Messenger (optional)
+                <input type="tel" name="phone" placeholder="+49 ... or Telegram / WhatsApp" autocomplete="tel">
+              </label>
+              <label>
+                Preferred language
+                <select name="language" required>
+                  <option value="English">English</option>
+                  <option value="Ukrainian">Українська (Ukrainian)</option>
+                  <option value="Russian">Русский (Russian)</option>
+                </select>
+              </label>
+            </div>
+
+            <label>
+              Booking option
+              <select name="booking_type" id="bookingTypeSelect" required>
+                <option value="First consultation (45–50 min — €30, or free with 2nd session)">First consultation (45–50 min — &euro; 30, or free with 2nd session)</option>
+                <option value="Single session (50 min — €30)">Single session (50 min — &euro; 30)</option>
+                <option value="Reduced-rate spot inquiry">Reduced-rate spot (students, veterans, people with disabilities)</option>
+                <option value="General question before booking">General question before booking</option>
+              </select>
+            </label>
+
+            <div class="form-row">
+              <label>
+                Preferred day
+                <select name="preferred_day" required>
+                  <option value="Tuesday (16:00–20:00 CET)">Tuesday (16:00–20:00 CET)</option>
+                  <option value="Thursday (16:00–20:00 CET)">Thursday (16:00–20:00 CET)</option>
+                  <option value="Either Tuesday or Thursday">Either Tuesday or Thursday</option>
+                </select>
+              </label>
+              <label>
+                Preferred time (CET)
+                <select name="preferred_time" required>
+                  <option value="16:00 – 17:00 CET">16:00 – 17:00 CET</option>
+                  <option value="17:00 – 18:00 CET">17:00 – 18:00 CET</option>
+                  <option value="18:00 – 19:00 CET">18:00 – 19:00 CET</option>
+                  <option value="19:00 – 20:00 CET">19:00 – 20:00 CET</option>
+                  <option value="Flexible within 16:00–20:00 CET">Flexible within 16:00–20:00 CET</option>
+                </select>
+              </label>
+            </div>
+
+            <div class="form-row">
+              <label>
+                Preferred start date (optional)
+                <input type="date" name="preferred_date" id="preferredDate">
+              </label>
+              <label>
+                Main topic (optional)
+                <select name="topic">
+                  <option value="Not specified">Choose a topic or describe below</option>
+                  <option value="Anxiety & worry">Anxiety &amp; worry</option>
+                  <option value="Sleep difficulties">Sleep difficulties</option>
+                  <option value="Low mood">Low mood</option>
+                  <option value="Relationship difficulties">Relationship difficulties</option>
+                  <option value="Stress & life transitions">Stress &amp; life transitions</option>
+                  <option value="Adjusting to a new place">Adjusting to a new place</option>
+                  <option value="Other">Other</option>
+                </select>
+              </label>
+            </div>
+
+            <label>
+              What brings you here / brief note
+              <textarea name="message" placeholder="A few sentences on what you'd like to talk about, or any scheduling notes." required></textarea>
+            </label>
+
+            <label class="form-check">
+              <input type="checkbox" name="consent" value="Confirmed" required>
+              <span>I understand this is non-clinical psychological consultation (not emergency or medical care), and I agree that the details above are sent to Mykyta Melnik to arrange my appointment.</span>
+            </label>
+
+            <div class="form-actions">
+              <button class="submit" type="submit">Send booking request</button>
+              <a class="link-quiet" id="mailtoFallback" href="mailto:Mykyta.melnik.work@gmail.com?subject=Consultation%20Booking%20Request">Or send via email app</a>
+            </div>
+          </form>
+        </div>
+
+        <aside class="contact-aside" data-reveal data-reveal-delay="2">
+          <h3>Practical details</h3>
+          <div class="contact-aside-item">
+            <div class="contact-aside-label">Response time</div>
+            <div>Within 1–2 business days</div>
+          </div>
+          <div class="contact-aside-item">
+            <div class="contact-aside-label">Booking email</div>
+            <div><a href="mailto:Mykyta.melnik.work@gmail.com">Mykyta.melnik.work@gmail.com</a></div>
+          </div>
+          <div class="contact-aside-item">
+            <div class="contact-aside-label">Availability</div>
+            <div>Tuesdays &amp; Thursdays, 16:00–20:00 CET</div>
+          </div>
+          <div class="contact-aside-item">
+            <div class="contact-aside-label">Format &amp; Languages</div>
+            <div>Online video call &middot; English, Українська, Русский</div>
+          </div>
+          <div class="contact-aside-item">
+            <div class="contact-aside-label">Session fees</div>
+            <div>&euro; 30 (first session free if continuing with a second)</div>
+          </div>
+        </aside>
+      </div>
+
+      <div class="note-box" data-reveal>
+        <p>This form isn't monitored around the clock and isn't suitable for emergencies. If you're in crisis, please see the resources in the <a href="index.html#scope">scope of practice</a> section.</p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="container">
+    <div class="footer-meta">
+      <span><strong>Mykyta Melnik</strong> &mdash; Psychological Consultant</span>
+      <span>Frankfurt am Main, Germany</span>
+      <span>English &middot; Українська &middot; Русский</span>
+    </div>
+    <a class="footer-top" href="#top">Back to top &uarr;</a>
+  </div>
+</footer>
+
+<script src="main.js"></script>
+
+</body>
+</html>
